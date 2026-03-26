@@ -1,0 +1,10 @@
+print("hello")
+rent=500
+food=870
+loan=567
+sale=6
+total=rent+food+loan
+print(total)
+sales=total/sale
+print(round(sales,3))
+print(round(6-5.7))

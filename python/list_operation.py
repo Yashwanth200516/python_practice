@@ -1,0 +1,13 @@
+values=[10,20,30,40]
+print("original list:",values)
+values.insert(4,50)
+print("after insert:",values)
+values.remove(10)
+print("after removing:",values)
+values.append(60)
+print("after appending:",values)
+print("length of list:",len(values))
+values.pop()
+print("after pop:",values)
+values.clear()
+print("after clearing:",values)
